@@ -1,0 +1,13 @@
+{
+  "name": "ux-polish-rules-marketplace",
+  "owner": {
+    "name": "ach"
+  },
+  "plugins": [
+    {
+      "name": "ux-polish-rules",
+      "source": "./",
+      "description": "Tiered UX feel-and-polish rules for building and reviewing app and web UI."
+    }
+  ]
+}

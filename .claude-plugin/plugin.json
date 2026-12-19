@@ -1,0 +1,9 @@
+{
+  "name": "ux-polish-rules",
+  "version": "0.1.0",
+  "description": "Tiered UX feel-and-polish rules for building and reviewing app and web UI: feedback, states, errors, forms, accessibility, motion timing, and optional premium styling.",
+  "author": {
+    "name": "ach"
+  },
+  "keywords": ["ux", "ui", "accessibility", "motion", "design-review"]
+}
